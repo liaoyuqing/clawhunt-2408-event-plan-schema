@@ -1,0 +1,16 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC1|合法样例通过数|5|5|docs/checks/pytest.log
+AC1|非法样例按预期失败数|5|5|docs/checks/pytest.log
+AC1|测试用例总数/通过数|15/15|15/15|docs/checks/pytest.log
+AC1|非法01 agenda仅2项失败关键字|minItems@/agenda|minItems@/agenda|docs/checks/pytest.log
+AC1|非法02 kpi目标值小数失败关键字|type@/kpis/0/target_value|type@/kpis/0/target_value|docs/checks/pytest.log
+AC1|非法05 channel越界失败关键字|enum@/promotion_plan/0/channel|enum@/promotion_plan/0/channel|docs/checks/pytest.log
+AC2|materials加price校验结果|失败 additionalProperties@/materials/0|失败 additionalProperties@/materials/0|docs/checks/pytest.log
+AC2|变异additionalProperties=true测试退出码|非0|1|docs/checks/negative-control.log
+AC2|materials项additionalProperties取值|false|false|schemas/ops/event_plan.v1.json
+AC3|risks仅2项校验结果|失败 minItems@/risks|失败 minItems@/risks|docs/checks/pytest.log
+AC3|变异risks.minItems=0测试退出码|非0|1|docs/checks/negative-control.log
+AC3|risks minItems取值|3|3|schemas/ops/event_plan.v1.json
+AC4|Schema元模式校验结果|通过|通过|docs/checks/pytest.log
+AC4|$schema字段取值|https://json-schema.org/draft/2020-12/schema|https://json-schema.org/draft/2020-12/schema|schemas/ops/event_plan.v1.json
+AC4|基线全量测试退出码|0|0|docs/checks/negative-control.log

@@ -1,0 +1,13 @@
+{
+  "registry_version": "v1",
+  "entries": [
+    {
+      "schema_id": "ops.event_plan",
+      "version": "1.0.0",
+      "path": "schemas/ops/event_plan.v1.json",
+      "checksum_sha256_12": "66e9cde82b0b",
+      "status": "active",
+      "checksum_match": true
+    }
+  ]
+}

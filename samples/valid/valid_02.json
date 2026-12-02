@@ -1,0 +1,152 @@
+{
+  "title": "会员年度答谢晚宴",
+  "one_liner": "答谢核心会员企业一年来的支持与共建。",
+  "goal": "面向核心会员企业举办年度答谢晚宴，强化关系维护并发布来年合作计划。",
+  "kpis": [
+    {
+      "name": "报名人数",
+      "target_value": 120
+    },
+    {
+      "name": "到场率",
+      "target_value": 90
+    },
+    {
+      "name": "满意度",
+      "target_value": 95
+    }
+  ],
+  "agenda": [
+    {
+      "start": "17:30",
+      "end": "18:30",
+      "segment": "迎宾签到",
+      "purpose": "签到并引导入席",
+      "format": "开场",
+      "owner_role": "礼仪组"
+    },
+    {
+      "start": "18:30",
+      "end": "19:00",
+      "segment": "年度回顾",
+      "purpose": "回顾年度成果",
+      "format": "分享",
+      "owner_role": "运营负责人"
+    },
+    {
+      "start": "19:00",
+      "end": "20:00",
+      "segment": "正式晚宴",
+      "purpose": "用餐与交流",
+      "format": "互动",
+      "owner_role": "会务组"
+    },
+    {
+      "start": "20:00",
+      "end": "20:40",
+      "segment": "合作签约",
+      "purpose": "签署来年合作协议",
+      "format": "对接",
+      "owner_role": "商务负责人"
+    },
+    {
+      "start": "20:40",
+      "end": "21:00",
+      "segment": "合影留念",
+      "purpose": "集体合影",
+      "format": "合影",
+      "owner_role": "会务组"
+    }
+  ],
+  "roles": [
+    {
+      "role": "晚宴统筹",
+      "tasks": [
+        "菜单确认",
+        "座位编排"
+      ],
+      "due": "T-5"
+    },
+    {
+      "role": "商务对接",
+      "tasks": [
+        "签约企业确认",
+        "协议准备"
+      ],
+      "due": "T-7"
+    },
+    {
+      "role": "礼仪接待",
+      "tasks": [
+        "迎宾引导",
+        "签到登记"
+      ],
+      "due": "T-0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "席位卡",
+      "quantity": 130,
+      "owner_role": "礼仪组"
+    },
+    {
+      "name": "签约台",
+      "quantity": 2,
+      "owner_role": "商务负责人"
+    },
+    {
+      "name": "背景板",
+      "quantity": 1,
+      "owner_role": "会务组"
+    }
+  ],
+  "promotion_plan": [
+    {
+      "day": "T-21",
+      "channel": "公众号",
+      "action": "发布晚宴邀请函"
+    },
+    {
+      "day": "T-14",
+      "channel": "社群",
+      "action": "群内定向邀请"
+    },
+    {
+      "day": "T-7",
+      "channel": "小程序通知",
+      "action": "推送席位确认提醒"
+    },
+    {
+      "day": "T-2",
+      "channel": "朋友圈",
+      "action": "嘉宾阵容预热"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "出席人数超预期",
+      "likelihood": "中",
+      "mitigation": "预留机动席位并准备加桌方案"
+    },
+    {
+      "risk": "签约环节临时变更",
+      "likelihood": "低",
+      "mitigation": "提前与签约方确认并准备替补议程"
+    },
+    {
+      "risk": "天气影响出行",
+      "likelihood": "中",
+      "mitigation": "提醒嘉宾提前出发并安排代驾信息"
+    }
+  ],
+  "signup_suggestion": {
+    "mode": "定向邀请",
+    "capacity": 130,
+    "waitlist": false
+  },
+  "pending_items": [
+    "确认晚宴场地档期",
+    "确认答谢礼品清单"
+  ]
+}

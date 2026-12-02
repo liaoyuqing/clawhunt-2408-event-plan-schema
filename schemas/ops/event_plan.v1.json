@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schema.clawhunt.example/ops/event_plan.v1.json",
+  "title": "会员空间平台活动方案输出 Schema",
+  "description": "运营辅助工具输出的活动方案结构。字段覆盖标题、一句话简介、目标、KPI、议程、分工、物料、宣传节奏、风险预案与报名建议；物料不承载价格字段，金额不由 AI 计算。本 Schema 校验后的内容只进入复核队列。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "one_liner",
+    "goal",
+    "kpis",
+    "agenda",
+    "roles",
+    "materials",
+    "promotion_plan",
+    "risks",
+    "signup_suggestion",
+    "pending_items"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40,
+      "description": "活动标题，按 Unicode 字符计最多 40 个字符（maxLength 以码点计数）。"
+    },
+    "one_liner": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60,
+      "description": "一句话简介，按 Unicode 字符计最多 60 个字符。"
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1,
+      "description": "活动目标描述。"
+    },
+    "kpis": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "target_value"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "报名人数",
+              "到场率",
+              "新增对接意向数",
+              "满意度"
+            ]
+          },
+          "target_value": {
+            "type": "integer",
+            "description": "目标值，必须为整数。"
+          }
+        }
+      }
+    },
+    "agenda": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start",
+          "end",
+          "segment",
+          "purpose",
+          "format",
+          "owner_role"
+        ],
+        "properties": {
+          "start": {
+            "type": "string",
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "end": {
+            "type": "string",
+            "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "segment": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "开场",
+              "分享",
+              "圆桌",
+              "互动",
+              "对接",
+              "茶歇",
+              "合影"
+            ]
+          },
+          "owner_role": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role",
+          "tasks",
+          "due"
+        ],
+        "properties": {
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tasks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "due": {
+            "type": "string",
+            "pattern": "^T[+-][0-9]+$",
+            "description": "相对活动日的截止标记，如 T-7 表示活动前 7 天、T+1 表示活动后 1 天。"
+          }
+        }
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "quantity",
+          "owner_role"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "数量，非负整数。"
+          },
+          "owner_role": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "promotion_plan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "day",
+          "channel",
+          "action"
+        ],
+        "properties": {
+          "day": {
+            "type": "string",
+            "pattern": "^T[+-][0-9]+$",
+            "description": "宣传动作相对活动日的时点，如 T-14。"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "公众号",
+              "小红书",
+              "社群",
+              "朋友圈",
+              "小程序通知",
+              "站内通知"
+            ]
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "risks": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "risk",
+          "likelihood",
+          "mitigation"
+        ],
+        "properties": {
+          "risk": {
+            "type": "string",
+            "minLength": 1
+          },
+          "likelihood": {
+            "type": "string",
+            "enum": [
+              "低",
+              "中",
+              "高"
+            ]
+          },
+          "mitigation": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "signup_suggestion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "capacity",
+        "waitlist"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "minLength": 1,
+          "description": "报名方式，如 定向邀请 / 公开报名 / 审核制。"
+        },
+        "capacity": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "名额上限，非负整数。"
+        },
+        "waitlist": {
+          "type": "boolean",
+          "description": "是否启用候补。"
+        }
+      }
+    },
+    "pending_items": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "待确认事项清单。"
+    },
+    "lint_issues": {
+      "type": "array",
+      "description": "系统入队前写入的静态检查提示；提示词要求模型不输出该字段，故此处仅作为可选属性保留。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "code",
+          "message"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "title": "季度会员开放日",
+  "one_liner": "开放日邀请潜在会员实地参观空间与服务体系。",
+  "goal": "通过开放日展示会员空间平台的服务能力，吸引潜在会员企业加入。",
+  "kpis": [
+    {
+      "name": "报名人数",
+      "target_value": 45
+    },
+    {
+      "name": "到场率",
+      "target_value": 75
+    },
+    {
+      "name": "新增对接意向数",
+      "target_value": 15
+    },
+    {
+      "name": "满意度",
+      "target_value": 88
+    }
+  ],
+  "agenda": [
+    {
+      "start": "14:00",
+      "end": "14:20",
+      "segment": "签到集合",
+      "purpose": "签到并分组",
+      "format": "开场",
+      "owner_role": "接待组"
+    },
+    {
+      "start": "14:20",
+      "end": "15:00",
+      "segment": "空间导览",
+      "purpose": "参观各类功能空间",
+      "format": "互动",
+      "owner_role": "讲解员"
+    },
+    {
+      "start": "15:00",
+      "end": "15:40",
+      "segment": "服务介绍",
+      "purpose": "介绍会员权益",
+      "format": "分享",
+      "owner_role": "会员顾问"
+    },
+    {
+      "start": "15:40",
+      "end": "16:10",
+      "segment": "问答交流",
+      "purpose": "解答入会疑问",
+      "format": "圆桌",
+      "owner_role": "会员顾问"
+    },
+    {
+      "start": "16:10",
+      "end": "16:30",
+      "segment": "合影留念",
+      "purpose": "合影结束",
+      "format": "合影",
+      "owner_role": "接待组"
+    }
+  ],
+  "roles": [
+    {
+      "role": "接待统筹",
+      "tasks": [
+        "签到分组",
+        "动线设计"
+      ],
+      "due": "T-1"
+    },
+    {
+      "role": "讲解团队",
+      "tasks": [
+        "导览讲解",
+        "答疑准备"
+      ],
+      "due": "T-2"
+    },
+    {
+      "role": "会员顾问",
+      "tasks": [
+        "权益讲解",
+        "意向登记"
+      ],
+      "due": "T-0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "参观证",
+      "quantity": 50,
+      "owner_role": "接待组"
+    },
+    {
+      "name": "会员手册",
+      "quantity": 50,
+      "owner_role": "会员顾问"
+    },
+    {
+      "name": "引导牌",
+      "quantity": 6,
+      "owner_role": "接待组"
+    }
+  ],
+  "promotion_plan": [
+    {
+      "day": "T-12",
+      "channel": "公众号",
+      "action": "发布开放日预约通道"
+    },
+    {
+      "day": "T-8",
+      "channel": "小红书",
+      "action": "发布空间实拍笔记"
+    },
+    {
+      "day": "T-4",
+      "channel": "朋友圈",
+      "action": "员工转发邀约海报"
+    },
+    {
+      "day": "T-1",
+      "channel": "小程序通知",
+      "action": "推送到场路线"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "参观动线拥堵",
+      "likelihood": "中",
+      "mitigation": "分批次错峰导览"
+    },
+    {
+      "risk": "现场转化不足",
+      "likelihood": "中",
+      "mitigation": "顾问一对一跟进意向"
+    },
+    {
+      "risk": "设备演示失败",
+      "likelihood": "低",
+      "mitigation": "准备演示备用终端"
+    }
+  ],
+  "signup_suggestion": {
+    "mode": "公开报名",
+    "capacity": 50,
+    "waitlist": true
+  },
+  "pending_items": [
+    "确认导览路线",
+    "确认讲解员排班"
+  ]
+}

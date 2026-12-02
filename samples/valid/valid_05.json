@@ -1,0 +1,164 @@
+{
+  "title": "产业链研学走访",
+  "one_liner": "组织会员企业走访标杆工厂，学习精益管理实践。",
+  "goal": "组织会员企业实地走访标杆工厂，交流精益生产与现场管理经验。",
+  "kpis": [
+    {
+      "name": "报名人数",
+      "target_value": 25
+    },
+    {
+      "name": "到场率",
+      "target_value": 85
+    },
+    {
+      "name": "新增对接意向数",
+      "target_value": 8
+    },
+    {
+      "name": "满意度",
+      "target_value": 92
+    }
+  ],
+  "agenda": [
+    {
+      "start": "08:30",
+      "end": "09:00",
+      "segment": "集合出发",
+      "purpose": "集合清点人数",
+      "format": "开场",
+      "owner_role": "带队组"
+    },
+    {
+      "start": "09:00",
+      "end": "09:40",
+      "segment": "工厂参观",
+      "purpose": "参观生产线",
+      "format": "互动",
+      "owner_role": "接待方"
+    },
+    {
+      "start": "09:40",
+      "end": "10:20",
+      "segment": "经验分享",
+      "purpose": "精益管理经验介绍",
+      "format": "分享",
+      "owner_role": "工厂讲师"
+    },
+    {
+      "start": "10:20",
+      "end": "10:40",
+      "segment": "茶歇交流",
+      "purpose": "自由交流",
+      "format": "茶歇",
+      "owner_role": "带队组"
+    },
+    {
+      "start": "10:40",
+      "end": "11:30",
+      "segment": "座谈对接",
+      "purpose": "供需与合作洽谈",
+      "format": "对接",
+      "owner_role": "带队组"
+    },
+    {
+      "start": "11:30",
+      "end": "11:50",
+      "segment": "合影返程",
+      "purpose": "合影并返程",
+      "format": "合影",
+      "owner_role": "带队组"
+    }
+  ],
+  "roles": [
+    {
+      "role": "带队统筹",
+      "tasks": [
+        "行程安排",
+        "人数清点"
+      ],
+      "due": "T-3"
+    },
+    {
+      "role": "对接联络",
+      "tasks": [
+        "与工厂对接",
+        "安全须知发放"
+      ],
+      "due": "T-7"
+    },
+    {
+      "role": "宣传记录",
+      "tasks": [
+        "现场拍照",
+        "纪要整理"
+      ],
+      "due": "T+1"
+    }
+  ],
+  "materials": [
+    {
+      "name": "安全帽",
+      "quantity": 30,
+      "owner_role": "带队统筹"
+    },
+    {
+      "name": "参观背心",
+      "quantity": 30,
+      "owner_role": "带队统筹"
+    },
+    {
+      "name": "饮用水",
+      "quantity": 40,
+      "owner_role": "宣传记录"
+    }
+  ],
+  "promotion_plan": [
+    {
+      "day": "T-14",
+      "channel": "公众号",
+      "action": "发布研学走访招募"
+    },
+    {
+      "day": "T-10",
+      "channel": "社群",
+      "action": "会员群限额报名"
+    },
+    {
+      "day": "T-3",
+      "channel": "站内通知",
+      "action": "发送集合地点与须知"
+    },
+    {
+      "day": "T+1",
+      "channel": "公众号",
+      "action": "发布走访回顾图文"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "交通安全风险",
+      "likelihood": "低",
+      "mitigation": "统一租用合规车辆并购买保险"
+    },
+    {
+      "risk": "工厂接待临时调整",
+      "likelihood": "中",
+      "mitigation": "提前确认并准备备选参观点"
+    },
+    {
+      "risk": "参观人员体力不足",
+      "likelihood": "低",
+      "mitigation": "合理安排休息并准备饮水"
+    }
+  ],
+  "signup_suggestion": {
+    "mode": "审核制",
+    "capacity": 30,
+    "waitlist": false
+  },
+  "pending_items": [
+    "确认工厂接待函",
+    "确认车辆供应商"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "title": "秋季产业对接沙龙",
+  "one_liner": "会员企业与供应链服务商面对面，促成务实合作。",
+  "goal": "围绕智能制造供应链，组织 40 家会员企业开展供需对接，形成可跟进合作线索。",
+  "kpis": [
+    {
+      "name": "报名人数",
+      "target_value": 60
+    },
+    {
+      "name": "到场率",
+      "target_value": 85
+    },
+    {
+      "name": "新增对接意向数",
+      "target_value": 25
+    },
+    {
+      "name": "满意度",
+      "target_value": 90
+    }
+  ],
+  "agenda": [
+    {
+      "start": "13:30",
+      "end": "14:00",
+      "segment": "签到入场",
+      "purpose": "完成签到并领取资料",
+      "format": "开场",
+      "owner_role": "会务组"
+    },
+    {
+      "start": "14:00",
+      "end": "14:20",
+      "segment": "主办方致辞",
+      "purpose": "介绍平台定位与本期主题",
+      "format": "开场",
+      "owner_role": "运营负责人"
+    },
+    {
+      "start": "14:20",
+      "end": "15:10",
+      "segment": "主题分享",
+      "purpose": "解读供应链协同趋势",
+      "format": "分享",
+      "owner_role": "特邀讲师"
+    },
+    {
+      "start": "15:10",
+      "end": "15:30",
+      "segment": "茶歇交流",
+      "purpose": "自由交流与名片交换",
+      "format": "茶歇",
+      "owner_role": "会务组"
+    },
+    {
+      "start": "15:30",
+      "end": "16:30",
+      "segment": "圆桌讨论",
+      "purpose": "聚焦采购与交付痛点",
+      "format": "圆桌",
+      "owner_role": "主持嘉宾"
+    },
+    {
+      "start": "16:30",
+      "end": "17:10",
+      "segment": "一对一对接",
+      "purpose": "按匹配表安排洽谈",
+      "format": "对接",
+      "owner_role": "对接协调员"
+    },
+    {
+      "start": "17:10",
+      "end": "17:30",
+      "segment": "集体合影",
+      "purpose": "合影留念并结束",
+      "format": "合影",
+      "owner_role": "会务组"
+    }
+  ],
+  "roles": [
+    {
+      "role": "会务统筹",
+      "tasks": [
+        "场地布置",
+        "签到台值守",
+        "物料清点"
+      ],
+      "due": "T-1"
+    },
+    {
+      "role": "招商邀约",
+      "tasks": [
+        "会员企业邀约",
+        "匹配表整理"
+      ],
+      "due": "T-10"
+    },
+    {
+      "role": "宣传运营",
+      "tasks": [
+        "推送宣传图文",
+        "社群提醒"
+      ],
+      "due": "T-7"
+    },
+    {
+      "role": "现场主持",
+      "tasks": [
+        "串场主持",
+        "时间控场"
+      ],
+      "due": "T-0"
+    }
+  ],
+  "materials": [
+    {
+      "name": "签到表",
+      "quantity": 2,
+      "owner_role": "会务组",
+      "price": 120
+    },
+    {
+      "name": "桌牌",
+      "quantity": 40,
+      "owner_role": "会务组"
+    },
+    {
+      "name": "资料袋",
+      "quantity": 60,
+      "owner_role": "会务组"
+    },
+    {
+      "name": "饮用水",
+      "quantity": 80,
+      "owner_role": "会务组"
+    }
+  ],
+  "promotion_plan": [
+    {
+      "day": "T-14",
+      "channel": "公众号",
+      "action": "发布活动预告长文"
+    },
+    {
+      "day": "T-10",
+      "channel": "社群",
+      "action": "会员群定向邀约"
+    },
+    {
+      "day": "T-7",
+      "channel": "朋友圈",
+      "action": "海报转发扩散"
+    },
+    {
+      "day": "T-3",
+      "channel": "小程序通知",
+      "action": "向报名用户推送提醒"
+    },
+    {
+      "day": "T-1",
+      "channel": "站内通知",
+      "action": "发送到场指引"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "到场率低于预期",
+      "likelihood": "中",
+      "mitigation": "提前三天电话确认并开放候补名额"
+    },
+    {
+      "risk": "现场设备故障",
+      "likelihood": "低",
+      "mitigation": "提前测试投影与音响并准备备用设备"
+    },
+    {
+      "risk": "对接环节冷场",
+      "likelihood": "中",
+      "mitigation": "由对接协调员按匹配表主动引荐"
+    }
+  ],
+  "signup_suggestion": {
+    "mode": "审核制",
+    "capacity": 60,
+    "waitlist": true
+  },
+  "pending_items": [
+    "确认特邀讲师档期",
+    "确认场地消防备案"
+  ],
+  "lint_issues": [
+    {
+      "code": "TITLE_LEN",
+      "message": "标题接近 40 字上限，建议精简"
+    }
+  ]
+}

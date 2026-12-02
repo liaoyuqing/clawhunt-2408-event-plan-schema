@@ -1,0 +1,146 @@
+{
+  "title": "数字化转型工作坊",
+  "one_liner": "半日工作坊带会员企业梳理数字化改造路径。",
+  "goal": "以工作坊形式帮助会员企业识别数字化薄弱环节，形成初步改造清单。",
+  "kpis": [
+    {
+      "name": "报名人数",
+      "target_value": 30
+    },
+    {
+      "name": "到场率",
+      "target_value": 80
+    },
+    {
+      "name": "新增对接意向数",
+      "target_value": 10
+    }
+  ],
+  "agenda": [
+    {
+      "start": "09:00",
+      "end": "09:20",
+      "segment": "开场破冰",
+      "purpose": "介绍工作坊规则",
+      "format": "开场",
+      "owner_role": "引导师"
+    },
+    {
+      "start": "09:20",
+      "end": "10:20",
+      "segment": "方法讲解",
+      "purpose": "讲解诊断框架",
+      "format": "分享",
+      "owner_role": "引导师"
+    },
+    {
+      "start": "10:20",
+      "end": "10:40",
+      "segment": "茶歇交流",
+      "purpose": "短暂休息",
+      "format": "茶歇",
+      "owner_role": "会务组"
+    },
+    {
+      "start": "10:40",
+      "end": "11:40",
+      "segment": "分组演练",
+      "purpose": "按行业分组实操",
+      "format": "互动",
+      "owner_role": "助教"
+    },
+    {
+      "start": "11:40",
+      "end": "12:00",
+      "segment": "成果汇总",
+      "purpose": "各组汇报并收尾",
+      "format": "圆桌",
+      "owner_role": "引导师"
+    }
+  ],
+  "roles": [
+    {
+      "role": "课程引导",
+      "tasks": [
+        "讲义准备",
+        "现场引导"
+      ],
+      "due": "T-3"
+    },
+    {
+      "role": "助教支持",
+      "tasks": [
+        "分组协助",
+        "记录成果"
+      ],
+      "due": "T-0"
+    },
+    {
+      "role": "后勤保障",
+      "tasks": [
+        "教室布置",
+        "茶歇准备"
+      ],
+      "due": "T-1"
+    }
+  ],
+  "materials": [
+    {
+      "name": "讲义手册",
+      "quantity": 35,
+      "owner_role": "后勤保障"
+    },
+    {
+      "name": "便利贴",
+      "quantity": 100,
+      "owner_role": "助教支持"
+    },
+    {
+      "name": "白板笔",
+      "quantity": 20,
+      "owner_role": "助教支持"
+    }
+  ],
+  "promotion_plan": [
+    {
+      "day": "T-10",
+      "channel": "公众号",
+      "action": "发布工作坊招募"
+    },
+    {
+      "day": "T-5",
+      "channel": "社群",
+      "action": "会员群接龙报名"
+    },
+    {
+      "day": "T-1",
+      "channel": "站内通知",
+      "action": "发送开课提醒"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "参与企业基础差异大",
+      "likelihood": "中",
+      "mitigation": "预备分层次练习材料"
+    },
+    {
+      "risk": "现场讨论超时",
+      "likelihood": "高",
+      "mitigation": "设置时间提示并安排助教控场"
+    },
+    {
+      "risk": "报名不足",
+      "likelihood": "低",
+      "mitigation": "定向邀请重点会员企业补位"
+    }
+  ],
+  "signup_suggestion": {
+    "mode": "公开报名",
+    "capacity": 35,
+    "waitlist": true
+  },
+  "pending_items": [
+    "确认引导师档期"
+  ]
+}
